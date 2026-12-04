@@ -60,7 +60,7 @@ udp://31.38.161.123:6969/announce
 
 udp://51.15.41.46:6969/announce
 
-udp://admin.52ywp.com:6969/announce
+udp://89.234.156.205:451/announce
 
 udp://anime-tracker.aruku.kro.kr:8081/announce
 
@@ -90,8 +90,6 @@ udp://open.ftorrent.com:443/announce
 
 udp://open.stealth.si:80/announce
 
-udp://open.tracker.cl:1337/announce
-
 udp://retracker01-msk-virt.corbina.net:80/announce
 
 udp://stairs.lat:6969/announce
@@ -99,8 +97,6 @@ udp://stairs.lat:6969/announce
 udp://t.overflow.biz:6969/announce
 
 udp://t1.itrus.su:1212/announce
-
-udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
@@ -151,8 +147,6 @@ udp://tracker.torrent.eu.org:451/announce
 udp://tracker.torrents.observer:80/announce
 
 udp://tracker.transfur.org:6969/announce
-
-udp://tracker.tryhackx.org:6969/announce
 
 udp://tracker.wildkat.net:6969/announce
 
