@@ -52,7 +52,7 @@ https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
-udp://217.60.21.180:6969/announce
+udp://admin.52ywp.com:6969/announce
 
 udp://announce.augrains.com:6969/announce
 
@@ -61,10 +61,6 @@ udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
-
-udp://exodus.desync.com:6969/announce
-
-udp://explodie.org:6969/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -83,6 +79,8 @@ udp://open.ftorrent.com:443/announce
 udp://open.stealth.si:80/announce
 
 udp://open.tracker.cl:1337/announce
+
+udp://opentracker2.lain.moscow:6969/announce
 
 udp://retracker01-msk-virt.corbina.net:80/announce
 
