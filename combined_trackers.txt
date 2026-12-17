@@ -38,6 +38,8 @@ https://1.tracker.eu.org:443/announce
 
 https://t.213891.xyz:443/announce
 
+https://tr.nyacat.pw:443/announce
+
 https://track3r.site:443/announce
 
 https://tracker-zhuqiy.dgj055.icu:443/announce
@@ -82,7 +84,7 @@ udp://open.ftorrent.com:443/announce
 
 udp://open.stealth.si:80/announce
 
-udp://open.tracker.cl:1337/announce
+udp://opentracker2.lain.moscow:6969/announce
 
 udp://seedpeer.net:6969/announce
 
@@ -97,8 +99,6 @@ udp://t1.itrus.su:1212/announce
 udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
-
-udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
