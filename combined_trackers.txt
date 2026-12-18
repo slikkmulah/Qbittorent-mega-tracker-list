@@ -56,6 +56,8 @@ https://tracker.pmman.tech:443/announce
 
 https://tracker.vectahosting.eu:443/announce
 
+https://tracker.yume-hatsuyuki.moe:443/announce
+
 udp://admin.52ywp.com:6969/announce
 
 udp://announce.augrains.com:6969/announce
@@ -149,8 +151,6 @@ udp://tracker.qu.ax:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
