@@ -86,8 +86,6 @@ udp://su-data.com:6969/announce
 
 udp://t.overflow.biz:6969/announce
 
-udp://t1.itrus.su:1212/announce
-
 udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
