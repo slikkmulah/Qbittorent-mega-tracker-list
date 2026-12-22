@@ -32,6 +32,8 @@ http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
+http://tracker2.itzmx.com:6961/announce
+
 https://1.tracker.eu.org:443/announce
 
 https://t.213891.xyz:443/announce
@@ -53,6 +55,8 @@ https://tracker.pmman.tech:443/announce
 https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
+
+udp://admin.52ywp.com:6969/announce
 
 udp://announce.augrains.com:6969/announce
 
@@ -95,8 +99,6 @@ udp://t1.itrus.su:1212/announce
 udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
-
-udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
