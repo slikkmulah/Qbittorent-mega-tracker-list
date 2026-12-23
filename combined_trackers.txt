@@ -20,10 +20,6 @@ http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
 
-http://tracker.dler.org:6969/announce
-
-http://tracker.edkj.club:6969/announce
-
 http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
@@ -37,10 +33,6 @@ http://tracker2.itzmx.com:6961/announce
 https://1.tracker.eu.org:443/announce
 
 https://t.213891.xyz:443/announce
-
-https://t1.hloli.org:443/announce
-
-https://track3r.site:443/announce
 
 https://tracker-zhuqiy.dgj055.icu:443/announce
 
@@ -68,6 +60,8 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
 
+udp://explodie.org:6969/announce
+
 udp://ipv4announce.sktorrent.eu:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -83,6 +77,8 @@ udp://open.demonii.com:1337/announce
 udp://open.ftorrent.com:443/announce
 
 udp://open.stealth.si:80/announce
+
+udp://open.tracker.cl:1337/announce
 
 udp://seedpeer.net:6969/announce
 
@@ -112,7 +108,11 @@ udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.dler.com:6969/announce
 
+udp://tracker.dler.org:6969/announce
+
 udp://tracker.ducks.party:1984/announce
+
+udp://tracker.edkj.club:6969/announce
 
 udp://tracker.evergarden.uk:1914/announce
 
@@ -139,6 +139,8 @@ udp://tracker.qu.ax:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
+
+udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
