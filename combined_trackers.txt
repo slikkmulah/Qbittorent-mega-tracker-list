@@ -62,7 +62,7 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
 
-udp://explodie.org:6969/announce
+udp://exodus.desync.com:6969/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -88,19 +88,17 @@ udp://stairs.lat:6969/announce
 
 udp://su-data.com:6969/announce
 
+udp://t.overflow.biz:6969/announce
+
 udp://t1.itrus.su:1212/announce
 
 udp://t2.itrus.su:1212/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
-udp://tr4ck3r.duckdns.org:6969/announce
-
 udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.bittor.pw:1337/announce
-
-udp://tracker.bunk.im:6969/announce
 
 udp://tracker.cn.nyaa.net:6969/announce
 
@@ -143,6 +141,8 @@ udp://tracker.startwork.cv:1337/announce
 udp://tracker.t-rb.org:6969/announce
 
 udp://tracker.theoks.net:6969/announce
+
+udp://tracker.torrent.eu.org:451/announce
 
 udp://tracker.torrents.observer:80/announce
 
