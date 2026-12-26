@@ -1,38 +1,10 @@
-http://207.241.226.111:6969/announce
-
-http://207.241.231.226:6969/announce
-
-http://211.75.205.188:80/announce
-
-http://211.75.210.221:80/announce
-
-http://bt1.archive.org:6969/announce
-
-http://bt2.archive.org:6969/announce
-
-http://static.nyap2p.com:8080/announce
-
-http://tracker.23794.top:6969/announce
-
-http://tracker.auctor.tv:6969/announce
-
-http://tracker.dhitechnical.com:6969/announce
-
-http://tracker.dler.com:6969/announce
-
-http://tracker.internetwarriors.net:1337/announce
-
 http://tracker.mywaifu.best:6969/announce
-
-http://tracker.qu.ax:6969/announce
-
-http://tracker.renfei.net:8080/announce
-
-http://tracker2.itzmx.com:6961/announce
 
 https://1.tracker.eu.org:443/announce
 
 https://t.213891.xyz:443/announce
+
+https://tr.nyacat.pw:443/announce
 
 https://tracker-zhuqiy.dgj055.icu:443/announce
 
@@ -40,13 +12,7 @@ https://tracker.7471.top:443/announce
 
 https://tracker.augrains.com:443/announce
 
-https://tracker.jdx3.org:443/announce
-
-https://tracker.pmman.tech:443/announce
-
 https://tracker.vectahosting.eu:443/announce
-
-https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://wolf.parrot.run:443/announce
 
@@ -77,6 +43,8 @@ udp://open.demonii.com:1337/announce
 udp://open.ftorrent.com:443/announce
 
 udp://open.stealth.si:80/announce
+
+udp://open.tracker.cl:1337/announce
 
 udp://retracker01-msk-virt.corbina.net:80/announce
 
@@ -112,6 +80,8 @@ udp://tracker.dler.org:6969/announce
 
 udp://tracker.ducks.party:1984/announce
 
+udp://tracker.edkj.club:6969/announce
+
 udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.fastpeer.top:6969/announce
@@ -119,6 +89,8 @@ udp://tracker.fastpeer.top:6969/announce
 udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
+
+udp://tracker.ixuexi.click:6969/announce
 
 udp://tracker.nyaa.net:6969/announce
 
@@ -137,6 +109,8 @@ udp://tracker.peerfect.org:6969/announce
 udp://tracker.qu.ax:6969/announce
 
 udp://tracker.startwork.cv:1337/announce
+
+udp://tracker.t-rb.org:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
