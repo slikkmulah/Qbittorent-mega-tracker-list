@@ -84,6 +84,8 @@ udp://open.ftorrent.com:443/announce
 
 udp://open.stealth.si:80/announce
 
+udp://open.tracker.cl:1337/announce
+
 udp://seedpeer.net:6969/announce
 
 udp://stairs.lat:6969/announce
@@ -125,6 +127,8 @@ udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 
 udp://tracker.ixuexi.click:6969/announce
+
+udp://tracker.kagami.blog:810/announce
 
 udp://tracker.nyaa.net:6969/announce
 
