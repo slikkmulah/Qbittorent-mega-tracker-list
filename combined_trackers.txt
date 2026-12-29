@@ -54,13 +54,13 @@ https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://wolf.parrot.run:443/announce
 
+udp://admin.52ywp.com:6969/announce
+
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
-
-udp://explodie.org:6969/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -89,8 +89,6 @@ udp://t.overflow.biz:6969/announce
 udp://t1.itrus.su:1212/announce
 
 udp://t2.itrus.su:1212/announce
-
-udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
@@ -139,6 +137,8 @@ udp://tracker.qu.ax:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
+
+udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
