@@ -10,8 +10,6 @@ http://bt1.archive.org:6969/announce
 
 http://bt2.archive.org:6969/announce
 
-http://open.tracker.cl:1337/announce
-
 http://static.nyap2p.com:8080/announce
 
 http://tracker.23794.top:6969/announce
@@ -20,6 +18,8 @@ http://tracker.auctor.tv:6969/announce
 
 http://tracker.dler.com:6969/announce
 
+http://tracker.dler.org:6969/announce
+
 http://tracker.internetwarriors.net:1337/announce
 
 http://tracker.mywaifu.best:6969/announce
@@ -27,6 +27,8 @@ http://tracker.mywaifu.best:6969/announce
 http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
+
+http://tracker2.dler.org:80/announce
 
 http://tracker2.itzmx.com:6961/announce
 
@@ -62,6 +64,8 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://evan.im:6969/announce
 
+udp://explodie.org:6969/announce
+
 udp://ipv4announce.sktorrent.eu:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -78,6 +82,8 @@ udp://open.ftorrent.com:443/announce
 
 udp://open.stealth.si:80/announce
 
+udp://open.tracker.cl:1337/announce
+
 udp://seedpeer.net:6969/announce
 
 udp://stairs.lat:6969/announce
@@ -88,7 +94,11 @@ udp://t.overflow.biz:6969/announce
 
 udp://t1.itrus.su:1212/announce
 
+udp://t1.torrentstream.org:2710/announce
+
 udp://t2.itrus.su:1212/announce
+
+udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
@@ -101,8 +111,6 @@ udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.dler.com:6969/announce
-
-udp://tracker.dler.org:6969/announce
 
 udp://tracker.ducks.party:1984/announce
 
@@ -151,5 +159,3 @@ udp://tracker.tryhackx.org:6969/announce
 udp://tracker.wildkat.net:6969/announce
 
 udp://tracker.willy.pro:6969/announce
-
-udp://tracker2.dler.org:80/announce
