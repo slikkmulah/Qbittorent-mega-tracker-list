@@ -92,10 +92,6 @@ udp://t.overflow.biz:6969/announce
 
 udp://t1.itrus.su:1212/announce
 
-udp://t1.torrentstream.org:2710/announce
-
-udp://t2.itrus.su:1212/announce
-
 udp://tr4ck3r.duckdns.org:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
@@ -123,8 +119,6 @@ udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 
 udp://tracker.ixuexi.click:6969/announce
-
-udp://tracker.kagami.blog:810/announce
 
 udp://tracker.nyaa.net:6969/announce
 
